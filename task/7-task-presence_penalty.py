@@ -12,6 +12,10 @@ from task.app.main import run
 
 
 run(
+    OpenAIClient(
+        model_name='gpt-4o',
+    ), print_only_content=True,
+    presence_penalty=-2.0,
     # TODO:
     #  Use `presence_penalty` parameter with different range (-2.0 to 2.0). (doesn't work with anthropic)
 )

@@ -13,7 +13,8 @@ from task.app.main import run
 
 
 run(
-
+    # OpenAIClient(model_name='gpt-4o'),
+    AnthropicAIClient(model_name='claude-3-haiku-20240307'),
     print_request=True, # Switch to False if you do not want to see the request in console
     print_only_content=False, # Switch to True if you want to see only content from response
 )

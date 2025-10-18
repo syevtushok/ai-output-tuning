@@ -1,4 +1,3 @@
-from task.app.clients.anthropic_client import AnthropicAIClient
 from task.app.clients.openai_client import OpenAIClient
 from task.app.main import run
 
@@ -9,9 +8,10 @@ from task.app.main import run
 
 
 run(
-    #TODO:
-    # 1. Provide `deployment_name` with model from the list above👆
-    # 2. Use `n` parameter with value in range from 1 to 5! (with anthropic it won't work)
+    OpenAIClient(model_name='gpt-4o'),
+    print_request=True,  # Switch to False if you do not want to see the request in console
+    print_only_content=False,
+    n=2
 )
 
 # Pay attention to the number of choices in the response!

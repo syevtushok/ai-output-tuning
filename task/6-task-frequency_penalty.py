@@ -1,4 +1,3 @@
-from task.app.clients.anthropic_client import AnthropicAIClient
 from task.app.clients.openai_client import OpenAIClient
 from task.app.main import run
 
@@ -12,6 +11,10 @@ from task.app.main import run
 
 
 run(
+    OpenAIClient(
+        model_name='gpt-4o',
+    ), print_only_content=True,
+    frequency_penalty=1.0,
     # TODO:
     #  Use `frequency_penalty` parameter with different range (-2.0 to 2.0). (doesn't work with anthropic)
 )

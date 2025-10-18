@@ -12,6 +12,10 @@ from task.app.main import run
 
 
 run(
+    OpenAIClient(model_name='gpt-4o'),
+    print_request=False,  # Switch to False if you do not want to see the request in console
+    print_only_content=True,
+    seed=42,
     # TODO:
     #  1. Use `seed` parameter with value 42 (or whatever you want)
     #  2. Use `n` parameter with value 5 (with anthropic it won't work)

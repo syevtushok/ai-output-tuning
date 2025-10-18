@@ -12,6 +12,11 @@ from task.app.main import run
 
 
 run(
+    OpenAIClient(
+        model_name='gpt-4o',
+    ),
+    print_only_content=True,
+    stop=["\n\n"],
     # TODO:
     #  1. Use `stop`(for OpenAI) and `stop_sequences` (for Anthropic) parameter with value "\n\n"
     #  2. Use `stop`(for OpenAI) and `stop_sequences` (for Anthropic) parameter with values ["**Embedding Layer**", "**Transformer Blocks**", "**Training**"]

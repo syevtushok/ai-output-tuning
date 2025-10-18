@@ -1,7 +1,5 @@
-from task.app.clients.anthropic_client import AnthropicAIClient
 from task.app.clients.openai_client import OpenAIClient
 from task.app.main import run
-
 
 # TODO:
 #  Try the `temperature` parameter that controls the randomness of the output. It's a parameter for balancing creativity
@@ -12,6 +10,10 @@ from task.app.main import run
 
 
 run(
+    OpenAIClient(model_name='gpt-4o'),
+    print_request=True,  # Switch to False if you do not want to see the request in console
+    print_only_content=False,
+    temperature=1.0
     # TODO:
     #  Use `temperature` parameter with value in range from 0.0 to 1.0!
     #  (Optional) Use `temperature` parameter with value 2.1 and check what happens

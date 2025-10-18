@@ -8,6 +8,11 @@ from task.app.main import run
 
 
 run(
+    OpenAIClient(
+        model_name='gpt-4o',
+    ),
+    print_only_content=True,
+    max_tokens=-1,
     # TODO:
     #  Use `max_tokens` parameter with value 10
 )
